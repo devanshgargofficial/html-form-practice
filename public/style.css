@@ -1,0 +1,16 @@
+body{
+    text-align: center;
+}
+h2{
+    text-align: center;
+    background-color: aquamarine;
+}
+
+
+form {
+    background-color: aqua;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 5rem;
+    border-radius: 1cm;
+}
